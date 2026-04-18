@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env
+.env.local
+.env.production
+.env.development
+.vercel
+.partykit
+.DS_Store
+*.log
+.turbo
+.cache
+dist
+tsconfig.tsbuildinfo
