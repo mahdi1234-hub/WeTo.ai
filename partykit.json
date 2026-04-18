@@ -1,0 +1,10 @@
+{
+  "$schema": "https://www.partykit.io/schema.json",
+  "name": "weto-ai",
+  "main": "party/index.ts",
+  "compatibilityDate": "2025-04-01",
+  "parties": {
+    "chat": "party/chat.ts",
+    "users": "party/users.ts"
+  }
+}
