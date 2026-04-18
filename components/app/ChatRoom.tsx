@@ -501,7 +501,7 @@ export function ChatRoom({
               connected ? "bg-brand-500" : "bg-ink-300"
             )}
           />
-          {connected ? "Live connected via PartyKit" : "Connecting to room…"}
+          {connected ? "" : "Connecting to room…"}
         </div>
       </div>
     </div>

@@ -2,7 +2,6 @@
 
 import * as Dialog from "@radix-ui/react-dialog";
 import Fuse from "fuse.js";
-import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
@@ -103,18 +102,7 @@ export function SearchDialog({ open, onOpenChange, chats }: Props) {
               </button>
             ))}
           </div>
-          <div className="px-4 py-2 text-xs text-ink-400 border-t border-ink-100 flex items-center justify-between">
-            <span>
-              Fuzzy search powered by{" "}
-              <Link
-                href="https://fusejs.io/"
-                target="_blank"
-                className="underline"
-              >
-                Fuse.js
-              </Link>{" "}
-              — no external API.
-            </span>
+          <div className="px-4 py-2 text-xs text-ink-400 border-t border-ink-100 flex items-center justify-end">
             <span>esc to close</span>
           </div>
         </Dialog.Content>
